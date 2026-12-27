@@ -22,6 +22,12 @@ FlowImpute/
 └── utils.py                   # Auxiliary utility functions
 ```
 
+### Installation
+
+```bash
+pip install -r requirements.txt
+```
+
 ### Data Preparation
 
 1. Place the road network relation file at `data/{dataset_name}/roadnet_relation.pkl`
